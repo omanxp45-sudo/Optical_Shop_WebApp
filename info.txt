@@ -1,0 +1,8 @@
+when user press on quote-reply site should take himto the reply itslf
+show the image\video small icon replied to in reply message like whatsapp
+=============================
+Deploying to a client computer
+
+  1. Copy the entire Optical_Shop_WebApp folder to the client PC
+  2.  Double-click Install.bat  → desktop icon is created → window closes
+ 
